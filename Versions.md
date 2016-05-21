@@ -1,4 +1,3 @@
-# qtype_programmedresp wiki!
 ## Versions
 ### V1.1
 * Solved Warnings and Notices adding functions and categories.
